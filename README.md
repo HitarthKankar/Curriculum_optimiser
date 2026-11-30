@@ -1,13 +1,14 @@
 # Towards an Optimiser That Learns Its Own Curriculum
 
-Nonlinear Optimization course project (Hitarth Kankar, Dwij Mehta).
+Hitarth Kankar, Dwij Mehta.
 
 Models often lean on an easy signal (a shortcut) and fail on the cases where that signal is missing or
 misleading. This repo tests an optimiser that trains on the data as it comes, with no hand-made
 masking or curriculum: it reweighs the gradients of different parts of each batch, refits the weights
 after every epoch, and judges itself by how well the model does in every setting.
 
-**Results so far:** see [EXPERIMENTS_SUMMARY.md](EXPERIMENTS_SUMMARY.md).
+**Results:** every experiment's numbers are in [results/](results/), one JSON file per step (see the
+table below).
 
 ## Setup
 
@@ -34,8 +35,8 @@ The synthetic task is generated in code.
 
 ## Reproducing each step
 
-Step numbers follow [EXPERIMENTS_SUMMARY.md](EXPERIMENTS_SUMMARY.md). Every command takes
-`--seeds` (default 5) and `--gpu N` (default CPU), and overwrites its results file.
+Every command takes `--seeds` (default 5) and `--gpu N` (default CPU), and overwrites its results
+file.
 
 | Step | Command | Writes |
 |---|---|---|
@@ -48,4 +49,5 @@ Step numbers follow [EXPERIMENTS_SUMMARY.md](EXPERIMENTS_SUMMARY.md). Every comm
 The adaptive method is `combo_val_match` in [combo.py](combo.py) (`refit_q` refits the mix).
 The grid is the slowest step: several hours for all four datasets on shared GPUs.
 
-Step 0 (the two-view projection rule on DRB) lives in a separate repository and is not included here.
+An earlier version of the method (a two-view projection rule, tested on DRB stream-temperature data)
+lives in a separate repository and is not included here.
