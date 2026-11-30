@@ -1,0 +1,206 @@
+{
+ "wrong=0.05": {
+  "plain": [
+   {
+    "colour_right": 0.9996048808097839,
+    "colour_wrong": 0.00040502226329408586
+   },
+   {
+    "colour_right": 0.9997924566268921,
+    "colour_wrong": 0.0003859513672068715
+   },
+   {
+    "colour_right": 0.9964035749435425,
+    "colour_wrong": 0.00860860850661993
+   },
+   {
+    "colour_right": 0.9982139468193054,
+    "colour_wrong": 0.004837734159082174
+   },
+   {
+    "colour_right": 0.9992152452468872,
+    "colour_wrong": 0.005098918918520212
+   }
+  ],
+  "colour_removed": [
+   {
+    "colour_right": 0.7173053622245789,
+    "colour_wrong": 0.7033211588859558
+   },
+   {
+    "colour_right": 0.7177252173423767,
+    "colour_wrong": 0.7138170599937439
+   },
+   {
+    "colour_right": 0.723676323890686,
+    "colour_wrong": 0.7187187075614929
+   },
+   {
+    "colour_right": 0.7189918756484985,
+    "colour_wrong": 0.7149767875671387
+   },
+   {
+    "colour_right": 0.7261133790016174,
+    "colour_wrong": 0.7193555235862732
+   }
+  ],
+  "equal_weight": [
+   {
+    "colour_right": 0.8273409605026245,
+    "colour_wrong": 0.43114620447158813
+   },
+   {
+    "colour_right": 0.8399750590324402,
+    "colour_wrong": 0.38151293992996216
+   },
+   {
+    "colour_right": 0.7852147817611694,
+    "colour_wrong": 0.4816816747188568
+   },
+   {
+    "colour_right": 0.7743600010871887,
+    "colour_wrong": 0.49969762563705444
+   },
+   {
+    "colour_right": 0.7945850491523743,
+    "colour_wrong": 0.44850093126296997
+   }
+  ]
+ },
+ "wrong=0.15": {
+  "plain": [
+   {
+    "colour_right": 0.9707624912261963,
+    "colour_wrong": 0.08019440621137619
+   },
+   {
+    "colour_right": 0.9723951816558838,
+    "colour_wrong": 0.09899652749300003
+   },
+   {
+    "colour_right": 0.9552447199821472,
+    "colour_wrong": 0.11811811476945877
+   },
+   {
+    "colour_right": 0.9648740291595459,
+    "colour_wrong": 0.1044144257903099
+   },
+   {
+    "colour_right": 0.9603688716888428,
+    "colour_wrong": 0.11176830530166626
+   }
+  ],
+  "colour_removed": [
+   {
+    "colour_right": 0.7173053622245789,
+    "colour_wrong": 0.7033211588859558
+   },
+   {
+    "colour_right": 0.7177252173423767,
+    "colour_wrong": 0.7138170599937439
+   },
+   {
+    "colour_right": 0.723676323890686,
+    "colour_wrong": 0.7187187075614929
+   },
+   {
+    "colour_right": 0.7189918756484985,
+    "colour_wrong": 0.7149767875671387
+   },
+   {
+    "colour_right": 0.7261133790016174,
+    "colour_wrong": 0.7193555235862732
+   }
+  ],
+  "equal_weight": [
+   {
+    "colour_right": 0.7538521885871887,
+    "colour_wrong": 0.5880923271179199
+   },
+   {
+    "colour_right": 0.7818596959114075,
+    "colour_wrong": 0.5279814600944519
+   },
+   {
+    "colour_right": 0.7466533184051514,
+    "colour_wrong": 0.5957958102226257
+   },
+   {
+    "colour_right": 0.7330819964408875,
+    "colour_wrong": 0.6061277985572815
+   },
+   {
+    "colour_right": 0.7380812168121338,
+    "colour_wrong": 0.6171731352806091
+   }
+  ]
+ },
+ "wrong=0.25": {
+  "plain": [
+   {
+    "colour_right": 0.8852232098579407,
+    "colour_wrong": 0.32442283630371094
+   },
+   {
+    "colour_right": 0.9030718207359314,
+    "colour_wrong": 0.28039366006851196
+   },
+   {
+    "colour_right": 0.8763236403465271,
+    "colour_wrong": 0.3491491377353668
+   },
+   {
+    "colour_right": 0.888469934463501,
+    "colour_wrong": 0.318887323141098
+   },
+   {
+    "colour_right": 0.8805179595947266,
+    "colour_wrong": 0.3461146354675293
+   }
+  ],
+  "colour_removed": [
+   {
+    "colour_right": 0.7173053622245789,
+    "colour_wrong": 0.7033211588859558
+   },
+   {
+    "colour_right": 0.7177252173423767,
+    "colour_wrong": 0.7138170599937439
+   },
+   {
+    "colour_right": 0.723676323890686,
+    "colour_wrong": 0.7187187075614929
+   },
+   {
+    "colour_right": 0.7189918756484985,
+    "colour_wrong": 0.7149767875671387
+   },
+   {
+    "colour_right": 0.7261133790016174,
+    "colour_wrong": 0.7193555235862732
+   }
+  ],
+  "equal_weight": [
+   {
+    "colour_right": 0.7261951565742493,
+    "colour_wrong": 0.6456055045127869
+   },
+   {
+    "colour_right": 0.7303860187530518,
+    "colour_wrong": 0.6184870600700378
+   },
+   {
+    "colour_right": 0.730269730091095,
+    "colour_wrong": 0.6250250339508057
+   },
+   {
+    "colour_right": 0.7271283864974976,
+    "colour_wrong": 0.6379761695861816
+   },
+   {
+    "colour_right": 0.7506376504898071,
+    "colour_wrong": 0.6351213455200195
+   }
+  ]
+ }
+}

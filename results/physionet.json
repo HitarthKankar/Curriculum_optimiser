@@ -1,0 +1,186 @@
+{
+ "share_of_train": {
+  "no_blood_gas": 0.241125,
+  "no_lactate": 0.45025,
+  "no_liver_panel": 0.568,
+  "none_of_these": 0.126375
+ },
+ "deaths": 0.14025,
+ "runs": [
+  {
+   "everyone": {
+    "plain": 0.8507849983106206,
+    "plain_extras_hidden": 0.8345259100749584,
+    "trained_without_extras": 0.8415792569233272
+   },
+   "no_blood_gas": {
+    "plain": 0.8348706346443904,
+    "trained_on_this_setting_only": 0.7926383571179951,
+    "equal_weight": 0.8147261863325211,
+    "equal_weight_other_setting": 0.8430553834620333,
+    "plain_other_setting": 0.8473095353319042
+   },
+   "no_lactate": {
+    "plain": 0.8576767914322413,
+    "trained_on_this_setting_only": 0.8252365359914613,
+    "equal_weight": 0.8452520939993126,
+    "equal_weight_other_setting": 0.8328906589821662,
+    "plain_other_setting": 0.832310243584167
+   },
+   "no_liver_panel": {
+    "plain": 0.867667484010357,
+    "trained_on_this_setting_only": 0.8646710334539345,
+    "equal_weight": 0.865466228844802,
+    "equal_weight_other_setting": 0.8202061289879986,
+    "plain_other_setting": 0.8191306909437222
+   },
+   "none_of_these": {
+    "plain": 0.8517786561264822,
+    "trained_on_this_setting_only": 0.8276679841897233,
+    "equal_weight": 0.8522397891963109,
+    "equal_weight_other_setting": 0.8489669928149294,
+    "plain_other_setting": 0.8462633953750704
+   }
+  },
+  {
+   "everyone": {
+    "plain": 0.8460126891166423,
+    "plain_extras_hidden": 0.8361922638935817,
+    "trained_without_extras": 0.8479968965474091
+   },
+   "no_blood_gas": {
+    "plain": 0.8152337858220211,
+    "trained_on_this_setting_only": 0.7629220327184129,
+    "equal_weight": 0.8012095370692657,
+    "equal_weight_other_setting": 0.839264130696523,
+    "plain_other_setting": 0.8457439388661466
+   },
+   "no_lactate": {
+    "plain": 0.8462724098630533,
+    "trained_on_this_setting_only": 0.8221828246829602,
+    "equal_weight": 0.8499592959096913,
+    "equal_weight_other_setting": 0.8342635384949978,
+    "plain_other_setting": 0.8317923553719009
+   },
+   "no_liver_panel": {
+    "plain": 0.867472436084295,
+    "trained_on_this_setting_only": 0.8613337848728546,
+    "equal_weight": 0.8625212194996486,
+    "equal_weight_other_setting": 0.8133217113387085,
+    "plain_other_setting": 0.8125852481376561
+   },
+   "none_of_these": {
+    "plain": 0.8470355731225296,
+    "trained_on_this_setting_only": 0.8249670619235836,
+    "equal_weight": 0.8388669301712779,
+    "equal_weight_other_setting": 0.840824934402511,
+    "plain_other_setting": 0.8423140587066872
+   }
+  },
+  {
+   "everyone": {
+    "plain": 0.8505272115228191,
+    "plain_extras_hidden": 0.8372989951320844,
+    "trained_without_extras": 0.8491687001789492
+   },
+   "no_blood_gas": {
+    "plain": 0.8227607611091774,
+    "trained_on_this_setting_only": 0.7739006845341687,
+    "equal_weight": 0.8284168697064624,
+    "equal_weight_other_setting": 0.8454158571777025,
+    "plain_other_setting": 0.8493349137363362
+   },
+   "no_lactate": {
+    "plain": 0.8553141451236499,
+    "trained_on_this_setting_only": 0.8362971941313747,
+    "equal_weight": 0.8465148253342257,
+    "equal_weight_other_setting": 0.8343437364071334,
+    "plain_other_setting": 0.8354366028708133
+   },
+   "no_liver_panel": {
+    "plain": 0.8665057699891975,
+    "trained_on_this_setting_only": 0.8578722200312077,
+    "equal_weight": 0.8632671170630498,
+    "equal_weight_other_setting": 0.8235131514168341,
+    "plain_other_setting": 0.8205713340274248
+   },
+   "none_of_these": {
+    "plain": 0.8413702239789197,
+    "trained_on_this_setting_only": 0.8036890645586299,
+    "equal_weight": 0.8451251646903821,
+    "equal_weight_other_setting": 0.849163172220996,
+    "plain_other_setting": 0.8470806052134676
+   }
+  },
+  {
+   "everyone": {
+    "plain": 0.8478239541489909,
+    "plain_extras_hidden": 0.8344938744353092,
+    "trained_without_extras": 0.8491266534019095
+   },
+   "no_blood_gas": {
+    "plain": 0.820454809142592,
+    "trained_on_this_setting_only": 0.794770274973895,
+    "equal_weight": 0.8191060447847779,
+    "equal_weight_other_setting": 0.8388144795463277,
+    "plain_other_setting": 0.8461655355251684
+   },
+   "no_lactate": {
+    "plain": 0.8451544041825715,
+    "trained_on_this_setting_only": 0.8247444687663947,
+    "equal_weight": 0.8465365341823905,
+    "equal_weight_other_setting": 0.8342091670291429,
+    "plain_other_setting": 0.8333772836015659
+   },
+   "no_liver_panel": {
+    "plain": 0.8604957218059295,
+    "trained_on_this_setting_only": 0.8503296524288825,
+    "equal_weight": 0.8658263173236852,
+    "equal_weight_other_setting": 0.8192578065099312,
+    "plain_other_setting": 0.8193637361484386
+   },
+   "none_of_these": {
+    "plain": 0.8334650856389987,
+    "trained_on_this_setting_only": 0.8076745718050066,
+    "equal_weight": 0.8569828722002635,
+    "equal_weight_other_setting": 0.8435079943107971,
+    "plain_other_setting": 0.844600468378332
+   }
+  },
+  {
+   "everyone": {
+    "plain": 0.8466619113764062,
+    "plain_extras_hidden": 0.8330747957102277,
+    "trained_without_extras": 0.8533583611768092
+   },
+   "no_blood_gas": {
+    "plain": 0.8075472792667363,
+    "trained_on_this_setting_only": 0.7560766910314423,
+    "equal_weight": 0.8084319526627219,
+    "equal_weight_other_setting": 0.8441487293263726,
+    "plain_other_setting": 0.8470523691628151
+   },
+   "no_lactate": {
+    "plain": 0.8426832136331567,
+    "trained_on_this_setting_only": 0.8283481375617345,
+    "equal_weight": 0.843059500334678,
+    "equal_weight_other_setting": 0.8334167029143105,
+    "plain_other_setting": 0.8333990321879078
+   },
+   "no_liver_panel": {
+    "plain": 0.8649175225912653,
+    "trained_on_this_setting_only": 0.8550986813902843,
+    "equal_weight": 0.8594583240453367,
+    "equal_weight_other_setting": 0.8180411289476445,
+    "plain_other_setting": 0.8135840133007273
+   },
+   "none_of_these": {
+    "plain": 0.8418313570487483,
+    "trained_on_this_setting_only": 0.8074440052700923,
+    "equal_weight": 0.8465744400527009,
+    "equal_weight_other_setting": 0.8435015571740356,
+    "plain_other_setting": 0.8433274479511514
+   }
+  }
+ ]
+}
